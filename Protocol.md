@@ -1,1 +1,1 @@
-Discuss protocol implementation here.
+Baud rate of bluetooth module must be 57000!
