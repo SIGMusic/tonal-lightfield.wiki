@@ -1,24 +1,21 @@
-Baud rate of bluetooth COM port must be 57000!
+The baud rate of bluetooth COM port must be either 57600 or 9600 initially, depending on whether the JY-MCU module is version 1.05 or 1.06. It can then be changed to a different baud rate using the AT+BAUD commands.
 
-Packets are sent out as fast as possible, iterating over the array of channels. At 57 kbaud and 32 lights, this should result in about 20 fps.
+Packets are sent out as fast as possible, iterating over the array of channels. At 19200 baud and 7 lights, this should result in about 34 fps.
 
 # Message format
 
-0x53 | 0x49 | 0x47 | 0x4D | 0x55 | 0x53 | channel | red | green | blue | checksum
------|------|------|------|------|------|---------|-----|-------|------|----------
+0x53 | 0x49 | 0x47 | 0x4D | red | green | blue | checksum
+-----|------|------|------|-----|-------|------|----------
 
 ## Header
-ASCII encoded "SIGMUS"
-* 0x53, 0x49, 0x47, 0x4D, 0x55, 0x53
-* If the header is invalid, the packet is ignored
+ASCII encoded "SIGM"
+* 0x53, 0x49, 0x47, 0x4D
+* If the header is invalid, the packet is ignored and "ERR" is replied
 
 ## Data
-First byte: channel number
-* Each light listens on its channel, set by DIP switch on the back
-* All lights listen on channel 255
-
-Next 3 bytes: Red, Green, Blue values
+Red, Green, Blue values (0-255, where 255 is full brightness)
 
 ## Checksum
 Last byte: 8-bit sum of data bytes
-* If the checksum is invalid, the packet is ignored
+* If the checksum is invalid, the packet is ignored and "ERR" is replied
+* If the entire packet is valid, the new RGB values are used and "OK" is replied
