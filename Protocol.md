@@ -17,5 +17,5 @@ Red, Green, Blue values (0-255, where 255 is full brightness)
 
 ## Checksum
 Last byte: 8-bit sum of data bytes
-* If the checksum is invalid, the packet is ignored and "ERR" is replied
-* If the entire packet is valid, the new RGB values are used and "OK" is replied
+* If the checksum is invalid, the packet is ignored and "ERR" is replied, followed by a newline
+* If the entire packet is valid, the new RGB values are used and "OK" is replied, followed by a newline
