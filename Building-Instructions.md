@@ -7,7 +7,7 @@
     1. Note that VCC and GND are in reverse order on the FTDI, so you can't simply plug the FTDI straight into the JY-MCU headers
   3. Orange -> Rx
   4. Yellow -> Tx
-3. Using a serial monitor at 9600/8N1 with no line endings, send the following (in order):
+3. Using a serial monitor at 9600/8N1 with no line endings, send the following (in order). Newlines will cause the commands to fail.
   1. `AT+NAMELightXX` where `XX` is the identifier of the light (e.g. `01`)
     1. This sets the name of the Bluetooth module that is displayed when searching for devices
     2. Must be unique to each Bluetooth module
