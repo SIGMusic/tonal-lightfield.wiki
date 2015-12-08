@@ -31,3 +31,4 @@ First, buy all the materials listed at [Hardware](Hardware).
 2. Solder the transistors and resistors onto the solder breadboard according to the schematic.
 ![](http://i.imgur.com/iilgODgl.jpg)
 ![](http://i.imgur.com/FLRaBx3l.jpg)
+![](http://i.imgur.com/MJdICMt.jpg)
