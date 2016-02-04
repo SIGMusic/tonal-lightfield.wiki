@@ -3,6 +3,7 @@ Although other setups may be possible, this article will describe how to set up 
 1. First, install [Raspbian Lite](https://downloads.raspberrypi.org/raspbian_lite_latest) and load it onto the SD card. As of Feb. 2016, the current version is Jessie.
 2. Boot into Raspbian and login as pi (password: raspberry). This can be done with a monitor and keyboard setup or headless if you prefer.
 3. Run `sudo raspi-config` and select the following options:
+    - Change user password to something other than "raspberry"
     - Expand the filesystem
     - Under "Advanced Options", enable SPI
 4. Change the hostname, if desired. ([tutorial](http://www.howtogeek.com/167195/how-to-change-your-raspberry-pi-or-other-linux-devices-hostname/))
