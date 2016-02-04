@@ -10,9 +10,13 @@ Although other setups may be possible, this article will describe how to set up 
 
         sudo apt-get update
         sudo apt-get upgrade
-        sudo apt-get install git
+        sudo apt-get install git libboost-all-dev
         git clone https://github.com/SIGMusic/tonal-lightfield.git
         cd tonal-starfield
         git checkout rf
+        cd src/manager
+        mkdir bin
 
-6. Now that the source code is downloaded onto the Pi, we need to get the dependencies. TODO
+6. Install the RF24 library as described [here](http://tmrh20.github.io/RF24/RPi.html).
+7. Run `make -j 4` and wait for the project to compile without errors.
+8. Run `sudo bin/manager` to start the server.
