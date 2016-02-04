@@ -18,6 +18,6 @@ Although other setups may be possible, this article will describe how to set up 
         cd src/manager
         mkdir bin
 
-6. Install the RF24 library as described [here](http://tmrh20.github.io/RF24/RPi.html).
+6. Install the RF24 library as described [here](http://tmrh20.github.io/RF24/RPi.html). Say "Y" to all the options except for git, which has already been installed.
 7. Run `make -j 4` and wait for the project to compile without errors.
 8. Run `sudo bin/manager` to start the server.
