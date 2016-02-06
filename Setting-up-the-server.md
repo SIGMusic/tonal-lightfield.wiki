@@ -14,7 +14,7 @@ Although other setups may be possible, this article will describe how to set up 
 
         sudo apt-get update
         sudo apt-get upgrade
-        sudo apt-get install libboost-all-dev
+        sudo apt-get install libboost-all-dev ntpdate
         cd ~
         git clone https://github.com/SIGMusic/tonal-lightfield.git
         cd tonal-starfield
